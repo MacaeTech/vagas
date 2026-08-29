@@ -2,6 +2,8 @@
 
 * Para ver as vagas disponíveis, [clique aqui](https://github.com/macaetech/vagas/issues)
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/MacaeTech/vagas). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 * Para divulgar uma nova vaga:
 
   * Detalhar a vaga conforme o template de exemplo disponibilizado [aqui](https://github.com/MacaeTech/vagas/blob/master/template.md)
@@ -20,4 +22,3 @@
     
     
     
-
